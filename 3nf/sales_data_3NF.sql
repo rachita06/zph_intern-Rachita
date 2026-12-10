@@ -21,6 +21,7 @@ CREATE TABLE customers (
 );
 
 
+
 CREATE TABLE employees (
     employee_id BIGINT PRIMARY KEY,
     employee_name VARCHAR(100),
@@ -177,8 +178,18 @@ SELECT DISTINCT
     shipping_date
 FROM sales_data;
 
+
+
 -- to see customers data--
 SELECT * FROM customers;
+
+SELECT *
+FROM customers
+WHERE customer_country = 'Iran';
+
+SELECT customer_name , customer_id
+From customers 
+Where customer_country = 'Poland';
 
 --to see suppliers data--
 SELECT * FROM suppliers;
@@ -192,4 +203,5 @@ SELECT * FROM products;
 SELECT * FROM orders;
 
 SELECT * FROM order_items;
+
 
