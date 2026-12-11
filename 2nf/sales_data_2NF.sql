@@ -15,7 +15,7 @@ CREATE TABLE orders_2nf(
     customer_city VARCHAR(50),
     customer_state VARCHAR(50),
     customer_country VARCHAR(100),
-    employee_id BIGINT
+    employee_id BIGINT,
     employee_name VARCHAR(100),
     employee_dept VARCHAR(50),
     payment_method VARCHAR(30),
