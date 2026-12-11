@@ -16,18 +16,18 @@ CREATE TABLE sales_data_1NF(
      customer_country VARCHAR(100),
     product_id BIGINT,
     product_name VARCHAR(100),
-    product_category  VARCHAR(50)
-    unit_price DECIMAL
-    supplier_id BIGINT
-    supplier_name VARCHAR(100)
-    supplier_country VARCHAR(100)
-    employee_id BIGINT
-    employee_name VARCHAR(100)
-    employee_dept  VARCHAR(50)
-    quantity INT
+    product_category  VARCHAR(50),
+    unit_price DECIMAL,
+    supplier_id BIGINT,
+    supplier_name VARCHAR(100),
+    supplier_country VARCHAR(100),
+    employee_id BIGINT,
+    employee_name VARCHAR(100),
+    employee_dept  VARCHAR(50),
+    quantity INT,
     discount_pct DECIMAL(5,2),
     total_amount DECIMAL(5,2),
-    payment_method VARCHAR(30)
+    payment_method VARCHAR(30),
     order_status VARCHAR(20),
     shipping_date DATE NULL
     
