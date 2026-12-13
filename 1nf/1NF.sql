@@ -17,7 +17,7 @@ CREATE TABLE sales_data_1NF(
     product_id INT,
     product_name VARCHAR(100),
     product_category  VARCHAR(50),
-    unit_price DECIMAL,
+    unit_price DECIMAL(10,2)
     supplier_id INT,
     supplier_name VARCHAR(100),
     supplier_country VARCHAR(100),
