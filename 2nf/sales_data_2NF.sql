@@ -5,9 +5,9 @@ FROM Zakipoint_db.sales_data;
 //SECOND NORMALAIZATION
 
 CREATE TABLE orders_2nf(
-     order_id BIGINT PRIMARY KEY,
+     order_id INT PRIMARY KEY,
     order_date DATE,
-    customer_id BIGINT,
+    customer_id INT,
     customer_name VARCHAR(100),
     customer_email VARCHAR(100),
     customer_phone VARCHAR(20),
@@ -15,7 +15,7 @@ CREATE TABLE orders_2nf(
     customer_city VARCHAR(50),
     customer_state VARCHAR(50),
     customer_country VARCHAR(100),
-    employee_id BIGINT,
+    employee_id INT,
     employee_name VARCHAR(100),
     employee_dept VARCHAR(50),
     payment_method VARCHAR(30),
@@ -24,20 +24,20 @@ CREATE TABLE orders_2nf(
 
 
 CREATE TABLE products_2nf (
-    product_id BIGINT PRIMARY KEY,
+    product_id INT PRIMARY KEY,
     product_name VARCHAR(100),
     product_category VARCHAR(50),
     unit_price DECIMAL(10,2),
-    supplier_id BIGINT,
+    supplier_id INT,
     supplier_name VARCHAR(100),
     supplier_country VARCHAR(50)
 );
 
 
 CREATE TABLE order_items_2nf (
-    row_id BIGINT PRIMARY KEY,
-    order_id BIGINT,
-    product_id BIGINT,
+    row_id INT PRIMARY KEY,
+    order_id INT,
+    product_id INT,
     quantity INT,
     discount_pct DECIMAL(5,2),
     total_amount DECIMAL(10,2),
