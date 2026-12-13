@@ -205,3 +205,11 @@ SELECT * FROM orders;
 SELECT * FROM order_items;
 
 
+//check whether duplicate primary key is there or not
+SELECT row_id, COUNT(*) as duplicate_rowid_count
+FROM sales_data_1NF
+GROUP BY row_id
+HAVING COUNT(*) > 1;
+
+
+
