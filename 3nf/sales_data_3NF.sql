@@ -11,7 +11,7 @@ WHERE order_id = '1006';
 -- in sales_data we have customer_id-> customer_name, customer_email,likewise....
 
 CREATE TABLE customers (
-    customer_id BIGINT PRIMARY KEY,
+    customer_id INT PRIMARY KEY,
     customer_name VARCHAR(100),
     customer_email VARCHAR(100),
     customer_phone VARCHAR(20),
@@ -23,24 +23,24 @@ CREATE TABLE customers (
 
 
 CREATE TABLE employees (
-    employee_id BIGINT PRIMARY KEY,
+    employee_id INT PRIMARY KEY,
     employee_name VARCHAR(100),
     employee_dept VARCHAR(50)
 );
 
 CREATE TABLE suppliers (
-    supplier_id BIGINT PRIMARY KEY,
+    supplier_id INT PRIMARY KEY,
     supplier_name VARCHAR(100),
     supplier_country VARCHAR(50)
 );
 
 
 CREATE TABLE products (
-    product_id BIGINT PRIMARY KEY,
+    product_id INT PRIMARY KEY,
     product_name VARCHAR(100),
     product_category VARCHAR(50),
     unit_price DECIMAL(10,2),
-    supplier_id BIGINT,
+    supplier_id INT,
     FOREIGN KEY (supplier_id) REFERENCES suppliers(supplier_id)
 );
 
@@ -49,7 +49,7 @@ CREATE TABLE orders (
     order_id BIGINT PRIMARY KEY,
     order_date DATE,
     customer_id BIGINT,
-    employee_id BIGINT,
+    employee_id INT,
     payment_method VARCHAR(30),
     order_status VARCHAR(20),
     FOREIGN KEY (customer_id) REFERENCES customers(customer_id),
@@ -59,8 +59,8 @@ CREATE TABLE orders (
 
 CREATE TABLE order_items (
     row_id BIGINT PRIMARY KEY,
-    order_id BIGINT,
-    product_id BIGINT,
+    order_id INT,
+    product_id INT,
     quantity INT,
     discount_pct DECIMAL(5,2),
     total_amount DECIMAL(10,2),
